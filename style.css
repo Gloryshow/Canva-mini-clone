@@ -1,0 +1,234 @@
+
+
+.main-container{
+    background: linear-gradient(blue,green);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+.container{
+    width: 80vw;
+    height: 80vh;
+    display: flex;
+    
+}
+.box{
+    width: 40%;
+    height: 100vh;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 20px 0px 0px 20px;
+    overflow-y: auto;
+}
+.box-2{
+    width:50%;
+    height: 100vh;
+    background: linear-gradient(90deg,orange,yellow);
+    border: 1px solid black;
+    border-radius: 0px 20px 20px 0px;
+    justify-content: space-around;
+}
+.heading-1{
+    text-align: center;
+}
+.canva-pro{
+    background: linear-gradient(270deg,green, purple);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.heading-2{
+    text-align: center;
+}
+.text-container{
+    width: 500px;
+    height: 50px;
+    background-color:beige;
+    margin: 30px;
+    display: flex;
+    justify-content: left;
+
+    
+}
+h3{
+    text-align: center;
+    margin-top: 10px;
+    margin-left: 20px;
+    
+}
+
+#button{
+    background-color:rgb(216, 216, 69);
+    width: 300px;
+    height: 20px;
+    
+    text-align: center;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+.but{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+
+}
+
+.box-2{
+    display: flex;
+    justify-content: 
+
+
+}
+.picture-box{
+    justify-self: start;
+    margin-bottom: 20px;
+    
+
+}
+.pic-1{
+    width: 150px;
+    height: 190px;
+    background-color: aliceblue;
+    margin: 10px;
+    background-image: url(download\ \(1\).jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.pic-2{
+     
+    width: 150px;
+    height: 100px;
+    background-color: aliceblue;
+    margin: 10px;
+    background-image: url(download\ \(2\).jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.pic-3{
+    width: 150px;
+    height: 150px;
+    background-color: aliceblue;
+    margin: 10px;
+    background-image: url(download\ \(3\).jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.pic-4{
+    width: 150px;
+    height: 140px;
+    background-color: aliceblue;
+    margin: 10px;
+    background-image: url(download\ \(4\).jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.picture-box-2{
+
+    justify-self: center;
+    margin-bottom: 20px;
+}
+
+.pic-5{
+    width: 150px;
+    height: 120px;
+    background-color: aliceblue;
+    margin: 10px;
+    background-image: url(images\ \(1\).jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.pic-6{
+    width: 150px;
+    height: 210px;
+    background-color: aliceblue;
+    margin: 10px;
+    background-image: url(download\ \(5\).jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.pic-7{
+    width: 150px;
+    height: 100px;
+    background-color: aliceblue;
+    margin: 10px;
+    background-image: url(images\ \(2\).jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.pic-8{
+    width: 150px;
+    height: 150px;
+    background-color: aliceblue;
+    margin: 10px;
+    background-image: url(images\ \(3\).jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.picture-box-3{
+    justify-self: left;
+    margin-bottom: 20px;
+}
+
+.pic-9{
+    width: 150px;
+    height: 120px;
+    background-color: aliceblue;
+    margin: 10px;
+    background-image: url(images\ \(4\).jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.pic-10{
+    width: 150px;
+    height: 100px;
+    background-color: aliceblue;
+    margin: 10px;
+    background-image: url(images\ \(5\).jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.pic-11{
+    width: 150px;
+    height: 200px;
+    background-color: aliceblue;
+    margin: 10px;
+    background-image: url(images\ \(6\).jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.pic-12{
+    width: 150px;
+    height: 160px;
+    background-color: aliceblue;
+    margin: 10px;
+    background-image: url(images\ \(7\).jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+}
